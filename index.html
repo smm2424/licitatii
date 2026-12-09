@@ -21,7 +21,7 @@ h1{font-size:22px;margin:0 0 8px} p{color:var(--muted);margin:8px 0} a{color:var
 <p><a id="intra" href="https://ecosistem.teg.ro/?d=lic#oportunitati">Deschide Oportunități în Ecosistem</a></p>
 </main>
 <script>
-/* v4.0 (07.12.2026, Sebastian: „e ok să fie doar pe ecosistem, pot intra și Victor și Darius în admin”): trimite în tabul Oportunități din ecosistem.teg.ro (contul Admin) și păstrează ?id=… din mailul zilnic (tabul alege singur Licitații sau Finanțări după id). Vechiul dashboard (Apps Script) nu mai e legat de aici. */
+/* v4.0.1 (09.12.2026: republicare, publicarea din 07.12 a rămas blocată în coadă; licitatii.teg.ro servea încă vechiul Apps Script) · v4.0 (07.12.2026, Sebastian: „e ok să fie doar pe ecosistem, pot intra și Victor și Darius în admin”): trimite în tabul Oportunități din ecosistem.teg.ro (contul Admin) și păstrează ?id=… din mailul zilnic (tabul alege singur Licitații sau Finanțări după id). Vechiul dashboard (Apps Script) nu mai e legat de aici. */
 (function () {
   var q = location.search.replace(/^[?]/, '').split('&').filter(function (x) { return /^id=[^&]+$/.test(x); }).join('&');
   var u = 'https://ecosistem.teg.ro/' + (q ? '?' + q : '?d=lic') + '#oportunitati';
